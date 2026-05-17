@@ -1,0 +1,12 @@
+$ git log
+commit 0f06eb81901f12827baecf5cf1613d98e23139ec (HEAD -> master)
+Author: Ярлушкин Кирилл <kirkir2011kir@gmail.com<U+0096>>
+Date:   Sun May 17 12:11:23 2026 +0300
+
+    change file
+
+commit 1e12dd2ef4e6fc290c1da2fe7c0d231db314370e
+Author: Ярлушкин Кирилл <kirkir2011kir@gmail.com<U+0096>>
+Date:   Sun May 17 12:06:56 2026 +0300
+
+    new file
